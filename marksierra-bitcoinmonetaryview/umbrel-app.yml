@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: bitcoin
 name: Monetary View
-version: "0.3.14"
+version: "0.3.15"
 tagline: See how much spam your Bitcoin node stores
 icon: https://raw.githubusercontent.com/MarkSierra/umbrel-community-app-store/main/marksierra-bitcoinmonetaryview/icon.svg
 description: >-
@@ -44,12 +44,12 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Security fixes from a full code and security review: a damaged settings file no longer deletes your scan
-  results, malformed requests are refused, and blocks with duplicated transactions are refused, as Bitcoin Core does. Once a week
-  (no longer daily) the app asks your node for the size of its UTXO set; to answer, Bitcoin writes the part of
-  the UTXO set it holds in memory to disk. Faster dashboard on a fully scanned chain. After an interrupted
-  first pass, the latest blocks are scanned without gaps. Your scan results are kept. Full notes:
-  https://github.com/MarkSierra/BitcoinMonetaryView/releases/tag/v0.3.14
+  Dashboard polish. While the scan is up to date, the status bar is a single line. On phones the header, the
+  tabs and the status line stay at the top of the screen. The table of analysed blocks keeps its Height
+  column in view when it scrolls sideways and loads 16 blocks at a time. History shows its three charts first,
+  then the custom range. The "Show as table" button of the spam-by-carrier chart is gone; its legend shows the
+  same figures. No rescan; your scan results are kept. Full notes:
+  https://github.com/MarkSierra/BitcoinMonetaryView/releases/tag/v0.3.15
 submitter: Mark Sierra
 submission: https://github.com/MarkSierra/umbrel-community-app-store
 backupIgnore:

@@ -8,7 +8,7 @@ services:
       APP_PORT: 8338
 
   web:
-    image: ghcr.io/marksierra/bitcoinmonetaryview:0.3.14@sha256:8523028d9603977d65bbc85d38395ce326980c3c0112c30a84e1e35c67a0e598
+    image: ghcr.io/marksierra/bitcoinmonetaryview:0.3.15@sha256:ac7038ee2898b571a736efdc721f71504cf26f8b2a53f092c43e12a1344834a8
     user: "1000:1000"
     init: true
     restart: on-failure
